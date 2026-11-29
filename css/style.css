@@ -609,6 +609,7 @@ textarea:focus {
 .contact > .wrap { padding-block: 96px 64px; }
 .contact__intro {
   flex: 1 1 400px;
+  min-width: min-content; /* never narrower than the title's longest word ("Togliamoci") */
   display: flex;
   flex-direction: column;
   gap: 28px;
