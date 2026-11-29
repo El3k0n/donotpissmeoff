@@ -2,7 +2,7 @@
 
 Source of [donotpissmeoff.com](https://donotpissmeoff.com), the portfolio of Diego Pignattini, web developer in Rome.
 
-It is a static site in English and Italian: a home, a privacy notice and a 404 page in each language, one stylesheet, three small scripts. No framework, no build step, no dependencies, no third-party requests. The whole home page, pigeon included, weighs less than most cookie banners.
+It is a static site in English and Italian: a home, three case studies, a privacy notice and a 404 page in each language, one stylesheet, three small scripts. No framework, no build step, no dependencies, no third-party requests. The whole home page, pigeon included, weighs less than most cookie banners.
 
 ![Don't Piss Me Off! logo](assets/logo-480.png)
 
@@ -10,9 +10,10 @@ It is a static site in English and Italian: a home, a privacy notice and a 404 p
 
 ```
 index.html          home
+work/               case studies, one page per project (served as /work/raving-room, ...)
 privacy.html        privacy notice (served as /privacy)
 404.html            not-found page, served for every missing URL
-it/                 the same three pages in Italian (/it/, /it/privacy, 404 under /it/)
+it/                 the same pages in Italian (/it/, /it/lavori/..., /it/privacy, 404 under /it/)
 css/style.css       all the styles: tokens, components, sections, responsive rules
 js/main.js          page interactions: one state object, one render(), strings in both languages
 js/mo.js            Mo the pigeon's animation (SVG clipping over the PNG artwork)
@@ -43,6 +44,8 @@ docs/               notes on Mo's artwork and animation
 Adding an interaction means adding a field to `state`, an entry in `actions` and an attribute in the HTML.
 
 **Two languages.** Each language has its own pages and URLs (`/` and `/it/`), linked with `hreflang`, so search engines index both. The text the scripts write lives in one table per language in `main.js`, picked by the page's `lang`. `js/lang.js` loads before the stylesheet: on a first visit to the English home it sends browsers that prefer Italian to `/it/` before anything is drawn, and a choice made with the footer switcher is remembered in `localStorage` and always wins. Arriving from another page of the site counts as a choice too, so nobody gets bounced back and forth.
+
+**Case studies.** Each project in the work section has its own page, all built from one template: the facts in a definition list, screenshots of the live product, what was built and how, structured data (Article and BreadcrumbList) and a share image cut from the page's own hero. Plain HTML like the rest, so a new one starts as a copy of an existing page.
 
 **Mo.** The pigeon is raster line art. `js/mo.js` wraps each large illustration in an inline SVG, cuts out the part that moves (head or wing) with a clip path and lets CSS keyframes rotate it; eyelids and steam are vectors drawn on top. Animations pause when off-screen. Details in [docs/mo-animation.md](docs/mo-animation.md).
 
