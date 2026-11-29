@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Genesis: Conway's Game of Life as a native Mac app — DPMO!</title>
-<meta name="description" content="Genesis, my open-source Game of Life for macOS: Swift and SwiftUI, a multi-core engine for four million cells, time travel and 19 rule sets. How it's built.">
+<meta name="description" content="Case study: Genesis, my open-source Game of Life for macOS, written in Swift and SwiftUI, with a multi-core engine, rewindable history and 19 rule sets.">
 <meta name="theme-color" content="#ef709d">
 <link rel="canonical" href="https://donotpissmeoff.com/work/genesis">
 <link rel="alternate" hreflang="en" href="https://donotpissmeoff.com/work/genesis">
@@ -20,8 +20,8 @@
 <meta property="og:locale" content="en_GB">
 <meta property="og:locale:alternate" content="it_IT">
 <meta property="og:title" content="Genesis: Conway's Game of Life as a native Mac app">
-<meta property="og:description" content="Swift and SwiftUI, four million cells on every core, time travel and 19 rule sets. Open source.">
-<meta property="og:image" content="https://donotpissmeoff.com/assets/og-genesis.png">
+<meta property="og:description" content="An open-source Mac app in Swift and SwiftUI that simulates grids of up to four million cells, with a history you can step back through and 19 rule sets.">
+<meta property="og:image" content="https://donotpissmeoff.com/assets/og-genesis.png?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Genesis case study: Conway's Game of Life as a native Mac app, by Diego Pignattini">
@@ -36,13 +36,13 @@
       "@type": "Article",
       "@id": "https://donotpissmeoff.com/work/genesis#article",
       "headline": "Genesis: Conway's Game of Life as a native Mac app",
-      "description": "Genesis, my open-source Game of Life for macOS: Swift and SwiftUI, a multi-core engine for four million cells, time travel and 19 rule sets. How it's built.",
+      "description": "Case study: Genesis, my open-source Game of Life for macOS, written in Swift and SwiftUI, with a multi-core engine, rewindable history and 19 rule sets.",
       "url": "https://donotpissmeoff.com/work/genesis",
       "mainEntityOfPage": "https://donotpissmeoff.com/work/genesis",
       "inLanguage": "en",
       "datePublished": "2026-11-29",
       "dateModified": "2026-11-29",
-      "image": ["https://donotpissmeoff.com/assets/og-genesis.png", "https://donotpissmeoff.com/assets/work-genesis.webp"],
+      "image": ["https://donotpissmeoff.com/assets/og-genesis.png?v=2", "https://donotpissmeoff.com/assets/work-genesis.webp"],
       "author": { "@type": "Person", "@id": "https://donotpissmeoff.com/#diego", "name": "Diego Pignattini", "url": "https://donotpissmeoff.com/" },
       "publisher": { "@id": "https://donotpissmeoff.com/#diego" },
       "isPartOf": { "@id": "https://donotpissmeoff.com/#website" },
@@ -53,7 +53,7 @@
       "@type": "SoftwareApplication",
       "@id": "https://donotpissmeoff.com/work/genesis#app",
       "name": "Genesis",
-      "description": "Conway's Game of Life as a native Mac app: a multi-core engine for grids up to 2048 × 2048 cells, time travel, cycle detection, 19 life-like rules and a pattern library.",
+      "description": "Conway's Game of Life as a native Mac app: a multi-core engine for grids up to 2048 × 2048 cells, undo across generations, cycle detection, 19 life-like rules and a pattern library.",
       "operatingSystem": "macOS 14 or later",
       "url": "https://github.com/El3k0n/gameoflife",
       "downloadUrl": "https://github.com/El3k0n/gameoflife/releases/latest",
@@ -108,7 +108,7 @@
         </ol>
       </nav>
       <h1 class="hero__title"><span class="hero__badge tilt-left">Case study — native macOS app, open source</span> Genesis</h1>
-      <p class="hero__lede">Conway's Game of Life, built for the Mac the way I wanted it: fast enough for four million cells, able to go back in time, and nice enough to leave running on a second screen.</p>
+      <p class="hero__lede">Genesis is Conway's Game of Life as a native Mac app. I wrote it in Swift as a personal project: it simulates grids of up to four million cells, and the code is open source.</p>
       <div class="hero__actions">
         <a class="btn btn--lime btn--shadow tilt-left" href="https://github.com/El3k0n/gameoflife/releases/latest">Download it</a>
         <a class="btn btn--ink tilt-right" href="https://github.com/El3k0n/gameoflife">Read the code</a>
@@ -117,7 +117,7 @@
     <dl class="facts">
       <div class="facts__row">
         <dt class="eyebrow">Client</dt>
-        <dd>Nobody. Side project: no brief, no deadline, no excuses.</dd>
+        <dd>None: personal project</dd>
       </div>
       <div class="facts__row">
         <dt class="eyebrow">The job</dt>
@@ -125,7 +125,7 @@
       </div>
       <div class="facts__row">
         <dt class="eyebrow">Stack</dt>
-        <dd>Swift, SwiftUI, AppKit, Core Animation. No dependencies.</dd>
+        <dd>Swift, SwiftUI, AppKit, Core Animation, no external libraries</dd>
       </div>
       <div class="facts__row">
         <dt class="eyebrow">Runs on</dt>
@@ -148,25 +148,25 @@
   <div class="wrap">
     <figure class="shot">
       <img class="shot__img" src="/assets/work-genesis.webp" alt="Genesis on a Mac: a symmetric Day &amp; Night pattern in pink and green, the pattern library on the left and the rule editor on the right" width="1236" height="695">
-      <figcaption class="shot__caption text-lime">The whole app in one window: pattern library on the left, the world in the middle, statistics and the rule editor on the right.</figcaption>
+      <figcaption class="shot__caption text-lime">Main window: pattern library on the left, the grid in the middle, statistics and rule editor on the right.</figcaption>
     </figure>
   </div>
 </section>
 
 <div class="marquee case-stack bg-lime" aria-hidden="true">
   <div class="marquee__track">
-    <span>Swift</span><span>///</span><span>SwiftUI</span><span>///</span><span>AppKit</span><span>///</span><span>Core Animation</span><span>///</span><span>GitHub Actions</span><span>///</span><span>Zero dependencies</span><span>///</span>
-    <span>Swift</span><span>///</span><span>SwiftUI</span><span>///</span><span>AppKit</span><span>///</span><span>Core Animation</span><span>///</span><span>GitHub Actions</span><span>///</span><span>Zero dependencies</span><span>///</span>
+    <span>Swift</span><span>///</span><span>SwiftUI</span><span>///</span><span>AppKit</span><span>///</span><span>Core Animation</span><span>///</span><span>GitHub Actions</span><span>///</span><span>Open source</span><span>///</span>
+    <span>Swift</span><span>///</span><span>SwiftUI</span><span>///</span><span>AppKit</span><span>///</span><span>Core Animation</span><span>///</span><span>GitHub Actions</span><span>///</span><span>Open source</span><span>///</span>
   </div>
 </div>
 
-<!-- The itch -->
+<!-- The project -->
 <section class="section bg-white">
   <div class="wrap split">
-    <h2 class="title case-brief__title">The<br>itch.</h2>
+    <h2 class="title case-brief__title">The<br>project.</h2>
     <div class="case-brief__text">
-      <p>A grid of cells, two rules. A dead cell with exactly three live neighbours comes alive; a live one with two or three stays alive; everything else dies. John Conway came up with it in 1970, and it has been written in every programming language there is.</p>
-      <p>Most versions are a toy in a browser tab. I wanted a real Mac app: native, fast on big grids, with an undo that goes back hundreds of generations and a rule editor worth playing with. No client, so no brief. Just a list of things I wanted, and nobody to blame if they didn't happen.</p>
+      <p>The Game of Life is a cellular automaton devised by the mathematician John Conway in 1970. It runs on a grid of cells, each one alive or dead: a dead cell with exactly three live neighbours comes alive, a live cell with two or three survives, and all the others die or stay dead.</p>
+      <p>I wanted a native Mac version that stays fast on very large grids, keeps a history you can step back through and lets you change the rules while the simulation runs. The code is public, so it also shows how I build a complete app: engine, interface, tests and release builds.</p>
     </div>
   </div>
 </section>
@@ -176,38 +176,37 @@
   <div class="wrap stack stack--loose">
     <div class="section-head">
       <h2 class="title">What I<br>built.</h2>
-      <p class="lede">A simulator, a pattern library and a drawing tool, in one window.</p>
     </div>
     <div class="case-feats">
       <article class="case-feat bg-white">
         <p class="case-feat__num">01</p>
-        <h3 class="case-feat__title">Four million cells, every core.</h3>
-        <p class="case-feat__text">Grids from 128 × 128 to 2048 × 2048, split into bands of rows that run in parallel on every core. From one generation a second to as fast as it goes.</p>
+        <h3 class="case-feat__title">Large grids</h3>
+        <p class="case-feat__text">Grids from 128 × 128 up to 2048 × 2048 cells. Each generation is split across all the processor's cores, at speeds from one generation per second up to as fast as the Mac can go.</p>
       </article>
       <article class="case-feat bg-pink">
         <p class="case-feat__num">02</p>
-        <h3 class="case-feat__title">Time travel.</h3>
-        <p class="case-feat__text">Step back through hundreds of generations, drawing and erasing included. Reset jumps back to where you pressed Play.</p>
+        <h3 class="case-feat__title">History</h3>
+        <p class="case-feat__text">You can step back through hundreds of generations, including the cells you drew or erased. Reset returns the grid to how it was when you pressed Play.</p>
       </article>
       <article class="case-feat bg-pink">
         <p class="case-feat__num">03</p>
-        <h3 class="case-feat__title">It notices loops.</h3>
-        <p class="case-feat__text">When the world freezes or starts repeating itself, Genesis tells you the period and can pause on its own.</p>
+        <h3 class="case-feat__title">Cycle detection</h3>
+        <p class="case-feat__text">When the grid stops changing or starts repeating, Genesis shows the length of the cycle and can pause the simulation on its own.</p>
       </article>
       <article class="case-feat bg-white">
         <p class="case-feat__num">04</p>
-        <h3 class="case-feat__title">19 rule sets, plus yours.</h3>
-        <p class="case-feat__text">Conway's Life, HighLife, Day &amp; Night, Seeds and more. Click the neighbour counts that give birth or survival and watch the world change under the new rule.</p>
+        <h3 class="case-feat__title">Rule sets</h3>
+        <p class="case-feat__text">19 built-in rules, including Conway's Life, HighLife, Day &amp; Night and Seeds. In the rule editor you choose which neighbour counts make a cell come alive or survive, and the running simulation follows the new rule.</p>
       </article>
       <article class="case-feat bg-white">
         <p class="case-feat__num">05</p>
-        <h3 class="case-feat__title">A library of patterns.</h3>
-        <p class="case-feat__text">Spaceships, oscillators, the Gosper glider gun, methuselahs. A pattern follows the pointer before you drop it: R rotates, F flips.</p>
+        <h3 class="case-feat__title">Pattern library</h3>
+        <p class="case-feat__text">Spaceships, oscillators, the Gosper glider gun and other known patterns. Before you place a pattern it follows the pointer, and you can rotate or flip it.</p>
       </article>
       <article class="case-feat bg-pink">
         <p class="case-feat__num">06</p>
-        <h3 class="case-feat__title">The formats people use.</h3>
-        <p class="case-feat__text">Open and save RLE, the format of Golly and LifeWiki, and plaintext .cells files. Export a PNG up to 4096 pixels wide.</p>
+        <h3 class="case-feat__title">Files and export</h3>
+        <p class="case-feat__text">Opens and saves RLE, the format used by Golly and LifeWiki, and plaintext .cells files. The grid can be exported as a PNG up to 4096 pixels wide.</p>
       </article>
     </div>
   </div>
@@ -218,16 +217,15 @@
   <div class="wrap stack stack--loose">
     <div class="section-head">
       <h2 class="title text-lime">On<br>screen.</h2>
-      <p class="lede">Screenshots taken by the app itself. More on that below.</p>
     </div>
     <div class="shots">
       <figure class="shot">
-        <img class="shot__img" src="/assets/case-genesis-day-and-night.webp" alt="Genesis running the Day &amp; Night rule from a fourfold-symmetric soup in the Synthwave palette" width="1236" height="777" loading="lazy">
-        <figcaption class="shot__caption">Day &amp; Night from a fourfold-symmetric soup, Synthwave palette.</figcaption>
+        <img class="shot__img" src="/assets/case-genesis-day-and-night.webp" alt="Genesis running the Day &amp; Night rule from a random symmetric starting pattern, in the Synthwave palette" width="1236" height="777" loading="lazy">
+        <figcaption class="shot__caption">The Day &amp; Night rule, started from a random symmetric pattern. Synthwave palette.</figcaption>
       </figure>
       <figure class="shot">
         <img class="shot__img" src="/assets/case-genesis-ink-and-paper.webp" alt="Genesis running Conway's Life on a small grid in the Ink &amp; Paper palette, with grid lines visible" width="1236" height="777" loading="lazy">
-        <figcaption class="shot__caption">Conway's Life on a small grid, Ink &amp; Paper palette, grid lines on.</figcaption>
+        <figcaption class="shot__caption">Conway's Life on a small grid with grid lines visible. Ink &amp; Paper palette.</figcaption>
       </figure>
     </div>
   </div>
@@ -238,33 +236,24 @@
   <div class="wrap split">
     <div class="case-hood__head">
       <h2 class="title">Under<br>the hood.</h2>
-      <p class="lede">The part I actually enjoyed.</p>
       <img class="case-hood__mo" data-mo="laptop" src="/assets/pigeon-laptop-hd.png?v=2" alt="Mo the pigeon at his laptop" width="1254" height="1254">
     </div>
     <dl class="case-specs">
       <div class="case-spec">
-        <dt>Column sums</dt>
-        <dd>For each row the engine first adds up every column of three cells; a neighbour count is then three column sums minus the cell itself. About half the work of visiting eight neighbours, and an 18-entry lookup table makes any rule as fast as Conway's.</dd>
+        <dt>Neighbour counting</dt>
+        <dd>For each row the engine first adds up every column of three cells, then gets each cell's neighbour count from three column sums. That is about half the work of checking eight neighbours one by one, and a lookup table makes every rule as fast as Conway's.</dd>
       </div>
       <div class="case-spec">
-        <dt>One pixel per cell</dt>
-        <dd>The world is drawn into a bitmap, one pixel per cell, and Core Animation scales it on the GPU with nearest-neighbour filtering. Zooming stays smooth on the biggest grid.</dd>
+        <dt>Rendering</dt>
+        <dd>The grid is drawn into a bitmap with one pixel per cell, and Core Animation scales it on the GPU. Zooming stays smooth on the largest grid.</dd>
       </div>
       <div class="case-spec">
-        <dt>History in bits</dt>
-        <dd>Every step back is packed at one bit per cell, 512 KB on the largest grid, in a ring buffer capped at 160 MB: 3,000 steps on the default grid. The same packed state is hashed to spot cycles.</dd>
+        <dt>Compact history</dt>
+        <dd>Each saved generation takes one bit per cell, 512 KB on the largest grid. The history is capped at 160 MB, about 3,000 steps on the default grid, and the same data is used to detect cycles.</dd>
       </div>
       <div class="case-spec">
-        <dt>Tested against known results</dt>
-        <dd>The tests check the engine against facts about Life: the blinker has period 2, Diehard vanishes after 130 generations, the R-pentomino settles at 116 cells in generation 1103.</dd>
-      </div>
-      <div class="case-spec">
-        <dt>Screenshots by the app itself</dt>
-        <dd>A script launches the app with snapshot options: set up the world, run it, save the window, quit. Every image in the README comes out the same way, every time.</dd>
-      </div>
-      <div class="case-spec">
-        <dt>CI and releases</dt>
-        <dd>GitHub Actions runs the tests, builds a universal app for Apple silicon and Intel, and launches it on every push. A version tag becomes a release.</dd>
+        <dt>Tests and releases</dt>
+        <dd>The tests check the engine against known results: the blinker has period 2, Diehard dies out after 130 generations, the R-pentomino settles at 116 cells in generation 1103. GitHub Actions runs them on every push, and each version tag publishes a universal build for Apple silicon and Intel.</dd>
       </div>
     </dl>
   </div>
@@ -293,8 +282,8 @@
 <section class="section case-cta bg-black">
   <div class="wrap split split--center">
     <div class="case-cta__copy">
-      <h2 class="title text-lime">Got something<br>real to build?</h2>
-      <p class="case-cta__lede">This one was for fun. Yours gets the same care, plus a fixed price up front and a date I stick to.</p>
+      <h2 class="title text-lime">Need an app<br>built?</h2>
+      <p class="case-cta__lede">Tell me what it has to do and when you need it. I'll reply with a fixed price and a delivery date.</p>
       <a class="btn btn--lime btn--shadow-pink tilt-left" href="/#contact">Hire me.</a>
     </div>
     <img class="case-cta__mo invert" data-mo="fly" src="/assets/pigeon-fly-hd.png?v=2" alt="Mo flying off with the laptop under his wing" width="2142" height="734">
