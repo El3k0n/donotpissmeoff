@@ -47,6 +47,15 @@
 	redir /it/index.html /it/ permanent
 	redir /it/privacy.html /it/privacy permanent
 	redir /dilemma/index.html /dilemma/ permanent
+	@case_html path_regexp case_html ^(/work|/it/lavori)/([a-z0-9-]+)\.html$
+	redir @case_html {re.case_html.1}/{re.case_html.2} permanent
+
+	# Case studies live at /work/<project> and /it/lavori/<project>; the folders
+	# themselves have no page, so they lead to the work section of the home.
+	redir /work /#work
+	redir /work/ /#work
+	redir /it/lavori /it/#work
+	redir /it/lavori/ /it/#work
 
 	# Clean URLs: /privacy serves privacy.html, /it/privacy serves it/privacy.html
 	try_files {path} {path}.html
@@ -62,7 +71,7 @@
 	header @static Cache-Control "public, max-age=3600"
 	@fonts path /assets/fonts/*
 	header @fonts Cache-Control "public, max-age=31536000, immutable"
-	@html path / /404.html /privacy /it/*
+	@html path / /404.html /privacy /work/* /it/*
 	header @html Cache-Control "no-cache"
 
 	# Missing pages get the custom 404 (with a real 404 status), in Italian under /it/
