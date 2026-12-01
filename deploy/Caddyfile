@@ -3,6 +3,10 @@
 # https://donotpissmeoff.com is the canonical address. Caddy gets and renews the
 # Let's Encrypt certificates on its own. www and the bare IP redirect to it.
 
+{
+	admin unix//var/lib/caddy/admin.sock
+}
+
 (security_headers) {
 	header {
 		Strict-Transport-Security "max-age=31536000"
