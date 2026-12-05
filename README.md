@@ -19,6 +19,7 @@ js/main.js          page interactions: one state object, one render(), strings i
 js/mo.js            Mo the pigeon's animation (SVG clipping over the PNG artwork)
 js/lang.js          language: sends Italian browsers to /it/, remembers the footer switcher
 assets/             artwork, screenshots, self-hosted fonts
+brand/logo.svg      the logo as a vector file (kept here, not published on the site)
 deploy.sh           publishes the public files to the server (rsync)
 deploy/Caddyfile    web server config: HTTPS, headers, caching, clean URLs, 404
 deploy/contact/     contact form backend: a small Python relay and its systemd unit
